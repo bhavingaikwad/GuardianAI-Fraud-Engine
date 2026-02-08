@@ -1,0 +1,14 @@
+# Ignore the massive raw data
+data/raw/
+*.csv
+
+# Ignore local environment
+venv/
+__pycache__/
+.DS_Store
+
+# Ignore model files (we will allow the final one later)
+*.pkl
+
+# Allow the small forensic samples we will create
+!data_sample/*.csv
